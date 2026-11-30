@@ -1,0 +1,26 @@
+[
+ {
+  "repo": "Stackroost",
+  "title": "Stackroost",
+  "description": "macOS developer console in one window \u2014 Homebrew services, ports, SSH server fleet, system doctor and disk cleanup. Tauri 2 + Rust + React 19.",
+  "language": "Rust",
+  "stars": 0,
+  "url": "https://github.com/Arpitpatidar00/Stackroost"
+ },
+ {
+  "repo": "job-hunter-bot",
+  "title": "job-hunter-bot",
+  "description": "Self-expanding, event-driven job intelligence engine \u2014 autonomous source discovery, BM25/TF-IDF scoring and AI validation, running on Cloudflare's edge.",
+  "language": "JavaScript",
+  "stars": 1,
+  "url": "https://github.com/Arpitpatidar00/job-hunter-bot"
+ },
+ {
+  "repo": "Git-Agent",
+  "title": "Git-Agent",
+  "description": "Event-driven GitHub automation bot \u2014 processes repository webhooks, runs user-defined rules, sends Slack notifications and performs automated write-backs.",
+  "language": "TypeScript",
+  "stars": 0,
+  "url": "https://github.com/Arpitpatidar00/Git-Agent"
+ }
+]

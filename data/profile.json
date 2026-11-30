@@ -1,0 +1,77 @@
+{
+ "github_user": "Arpitpatidar00",
+ "first_year": 2023,
+ "name_first": "Arpit",
+ "name_last": "Patidar",
+ "eyebrow": "SOFTWARE ENGINEER AT TRENDLANCE",
+ "tagline": [
+  "I build payments, commerce and Web3 products",
+  "end to end, from database schema to shipped UI."
+ ],
+ "location": "Indore, India",
+ "site_label": "portfolio",
+ "site_url": "https://portfolio-v1-arpit-patidars-projects-8854eb72.vercel.app",
+
+ "tiles": [
+  {
+   "id": "ship",
+   "label": "SHIP",
+   "value": "9+",
+   "unit": "products live",
+   "caption": ["StablecoinPay, IntentSwap, Metasub,", "EasyMB, 7 Vows and more."]
+  },
+  {
+   "id": "commit",
+   "label": "COMMIT",
+   "value": "{lifetime_contributions}",
+   "unit": "contributions",
+   "caption": ["Since {first_year}, across three companies", "and my own projects. Live from GitHub."]
+  },
+  {
+   "id": "build",
+   "label": "BUILD",
+   "value": "3",
+   "unit": "companies",
+   "caption": ["Trendlance today. Before that", "Metaverse Ventures and Amenses."]
+  }
+ ],
+
+ "featured_repos": [
+  {"repo": "Stackroost"},
+  {"repo": "job-hunter-bot"},
+  {"repo": "Git-Agent"}
+ ],
+
+ "experience": [
+  {
+   "when": "Sep 2026 → now",
+   "role": "Software Engineer",
+   "company": "Trendlance Innovations (Fameo)",
+   "highlights": "Merged two Node.js backends into one modular monolith for commerce and learning · Razorpay payments, GST invoicing and inventory · AWS CI/CD with health checks and rollback"
+  },
+  {
+   "when": "Aug 2025 → 2026",
+   "role": "Software Engineer, Full-Stack",
+   "company": "Metaverse Ventures",
+   "highlights": "Cross-chain treasury: swap, bridge and yield behind one quote-and-settlement layer · Privy embedded wallets · multi-chain virtual accounts with automated fund routing"
+  },
+  {
+   "when": "Jul 2024 → Aug 2025",
+   "role": "Associate Software Developer",
+   "company": "Amenses Innovation",
+   "highlights": "Turborepo monorepo with shared type and service packages · layered Node.js + TypeScript backends · ~30% lower query latency via MongoDB indexes and TanStack Query caching"
+  },
+  {
+   "when": "Mar 2024 → Jul 2024",
+   "role": "Software Developer Intern",
+   "company": "Amenses Innovation",
+   "highlights": "Shipped 2+ MERN products · ran sprint planning and code reviews · automated 2K+ monthly auth emails"
+  },
+  {
+   "when": "Aug 2023 → Nov 2023",
+   "role": "Software Developer Trainee",
+   "company": "Amenses Innovation",
+   "highlights": "First production codebase"
+  }
+ ]
+}

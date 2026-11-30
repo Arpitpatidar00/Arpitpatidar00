@@ -1,0 +1,41 @@
+name: Refresh profile cards
+
+# Redraws the cards from live GitHub data every day, an hour after the local
+# work-activity mirror pushes (23:00 IST = 17:30 UTC). Also on demand and on edits.
+"on":
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["data/profile.json", "data/portrait.txt", "scripts/**", "fonts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch contributions and repo details
+        run: python scripts/fetch_data.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render cards
+        run: python scripts/render_cards.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json data/repos.json cards
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "chore: refresh profile cards [skip ci]"
+          git push

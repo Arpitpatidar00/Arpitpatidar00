@@ -1,66 +1,17 @@
-<a href="https://portfolio-v1-arpit-patidars-projects-8854eb72.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img width="100%" alt="Arpit Patidar — Full-Stack & Web3 Engineer" src="assets/header-light.svg">
-  </picture>
-</a>
-
-<p align="center">
-  <a href="https://portfolio-v1-arpit-patidars-projects-8854eb72.vercel.app"><img src="https://img.shields.io/badge/Portfolio-f5a524?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/arpit-patidar-05b413232/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/devArpit0"><img src="https://img.shields.io/badge/@devArpit0-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="mailto:arpitpatidarappi01@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Arpitpatidar00&label=Profile%20views&color=22d3ee&style=for-the-badge" alt="Profile views"/>
-</p>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg">
-  <img width="100%" alt="01 — About: whoami" src="assets/section-about-light.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img width="100%" alt="whoami — Arpit Patidar, Full-Stack & Web3 Engineer. Now: Software Engineer at Metaverse Ventures building a cross-chain treasury (swap, bridge, yield, pay-in/out, stablecoins). Shipped: stablecoinpay.io, stables.link, intentswap.io, metasub.xyz, adventuredao.com. Stackroost v0.2.0." src="assets/terminal-light.svg">
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg">
-  <img width="100%" alt="02 — Building: Featured work" src="assets/section-work-light.svg">
-</picture>
-
-<p align="center">
-  <a href="https://github.com/Arpitpatidar00/Stackroost"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Stackroost-dark.svg"><img width="49%" alt="Stackroost" src="assets/cards/Stackroost-light.svg"></picture></a>
-  <a href="https://github.com/Arpitpatidar00/job-hunter-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/job-hunter-bot-dark.svg"><img width="49%" alt="job-hunter-bot" src="assets/cards/job-hunter-bot-light.svg"></picture></a>
-  <a href="https://github.com/Arpitpatidar00/Git-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Git-Agent-dark.svg"><img width="49%" alt="Git-Agent" src="assets/cards/Git-Agent-light.svg"></picture></a>
-  <a href="https://github.com/Arpitpatidar00/WarehousePulse-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/WarehousePulse-server-dark.svg"><img width="49%" alt="WarehousePulse" src="assets/cards/WarehousePulse-server-light.svg"></picture></a>
-  <a href="https://github.com/Arpitpatidar00/E-Commerce-Microservices"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/E-Commerce-Microservices-dark.svg"><img width="49%" alt="E-Commerce-Microservices" src="assets/cards/E-Commerce-Microservices-light.svg"></picture></a>
-  <a href="https://github.com/Arpitpatidar00/taskboard-race-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/taskboard-race-lab-dark.svg"><img width="49%" alt="taskboard-race-lab" src="assets/cards/taskboard-race-lab-light.svg"></picture></a>
-</p>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-path-dark.svg">
-  <img width="100%" alt="03 — Experience: Career path" src="assets/section-path-light.svg">
-</picture>
-
-| When | Role | Highlights |
-| :-- | :-- | :-- |
-| **Aug 2025 → now** | **Software Engineer, Full-Stack** · Metaverse Ventures *(remote)* | Cross-chain treasury — swap / bridge / yield execution behind one quote-and-settlement layer · Privy embedded wallets · multi-chain virtual accounts with automated fund routing |
-| **Jul 2024 → Aug 2025** | **Associate Software Developer** · Amenses Innovation | Turborepo monorepo with shared type & service packages · layered Node.js + TypeScript backends · **~30% lower query latency** via MongoDB indexes, aggregation pipelines and TanStack Query caching |
-| **Mar 2024 → Jul 2024** | **Software Developer Intern** · Amenses Innovation | Shipped 2+ MERN products · ran sprint planning and code reviews · automated **2K+ monthly** auth emails |
-| **Aug 2023 → Nov 2023** | **Software Developer Trainee** · Amenses Innovation | First production codebase |
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
-  <img width="100%" alt="04 — Stack: Toolbox" src="assets/section-stack-light.svg">
-</picture>
+<!-- Every card is an animated SVG drawn by scripts/render_cards.py from data/profile.json (edit your
+     words there) and refreshed daily by .github/workflows/refresh-profile.yml. Cards carry their own
+     spacing: keep each row on one line with no spaces between the <picture> tags. -->
+<div align="center">
+<a href="https://portfolio-v1-arpit-patidars-projects-8854eb72.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg"><img src="./cards/hero-light.svg" width="100%" alt="Arpit Patidar. Software engineer at Trendlance. I build payments, commerce and Web3 products end to end, from database schema to shipped UI." /></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/heatmap-dark.svg"><img src="./cards/heatmap-light.svg" width="100%" alt="Contribution graph in amber, refreshed daily" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/activity-dark.svg"><img src="./cards/activity-light.svg" width="100%" alt="Contributions in the last 12 months by month, with streak, active days and busiest day" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/tile-ship-dark.svg"><img src="./cards/tile-ship-light.svg" width="33.333%" alt="SHIP: 9+ products live" /></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/tile-commit-dark.svg"><img src="./cards/tile-commit-light.svg" width="33.333%" alt="COMMIT: lifetime contributions on GitHub" /></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/tile-build-dark.svg"><img src="./cards/tile-build-light.svg" width="33.333%" alt="BUILD: 3 companies" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-building-dark.svg"><img src="./cards/title-building-light.svg" width="100%" alt="What I'm building" /></picture><br>
+<a href="https://github.com/Arpitpatidar00/Stackroost"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-Stackroost-dark.svg"><img src="./cards/repo-Stackroost-light.svg" width="33.333%" alt="Stackroost" /></picture></a><a href="https://github.com/Arpitpatidar00/job-hunter-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-job-hunter-bot-dark.svg"><img src="./cards/repo-job-hunter-bot-light.svg" width="33.333%" alt="job-hunter-bot" /></picture></a><a href="https://github.com/Arpitpatidar00/Git-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/repo-Git-Agent-dark.svg"><img src="./cards/repo-Git-Agent-light.svg" width="33.333%" alt="Git-Agent" /></picture></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-worked-dark.svg"><img src="./cards/title-worked-light.svg" width="100%" alt="Where I've worked" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/experience-dark.svg"><img src="./cards/experience-light.svg" width="100%" alt="Experience: Software Engineer at Trendlance Innovations (Sep 2026 to now); Software Engineer, Full-Stack at Metaverse Ventures (Aug 2025 to 2026); Associate Software Developer, Intern and Trainee at Amenses Innovation (2023 to 2025)" /></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-toolbox-dark.svg"><img src="./cards/title-toolbox-light.svg" width="100%" alt="My toolbox" /></picture>
+</div>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,rust,react,nextjs,redux,materialui,tailwind&perline=8" alt="Languages & frontend"/><br/>
@@ -74,44 +25,26 @@
 | **Backend** | Node.js · NestJS · Express · Fastify · REST · GraphQL · WebSocket · SSE |
 | **Data** | MongoDB · Supabase · Redis · Prisma |
 | **Web3 & Payments** | Privy embedded wallets · cross-chain swap / bridge / yield · stablecoins · Stripe · Razorpay |
-| **Infra** | AWS EC2 / S3 · Cloudflare Workers · Vercel · GitHub Actions · Turborepo · Nx |
+| **Infra** | AWS EC2 / S3 / ECR / SSM · Cloudflare Workers · Vercel · GitHub Actions · Docker · Turborepo · Nx |
 | **Native** | Rust · Tauri 2 |
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-shipped-dark.svg">
-  <img width="100%" alt="05 — Live: Shipped in production" src="assets/section-shipped-light.svg">
-</picture>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-shipped-dark.svg"><img src="./cards/title-shipped-light.svg" width="100%" alt="Shipped in production" /></picture></div>
 
 <p align="center">
   <a href="https://stablecoinpay.io"><img src="https://img.shields.io/badge/StablecoinPay-DeFi-161b22?style=for-the-badge&labelColor=f5a524" alt="StablecoinPay"/></a>
   <a href="http://stables.link"><img src="https://img.shields.io/badge/Stables_Link-DeFi-161b22?style=for-the-badge&labelColor=f5a524" alt="Stables Link"/></a>
-  <a href="http://intentswap.io"><img src="https://img.shields.io/badge/IntentSwap-Platform-161b22?style=for-the-badge&labelColor=22d3ee" alt="IntentSwap"/></a>
-  <a href="https://metasub.xyz"><img src="https://img.shields.io/badge/Metasub-Web3-161b22?style=for-the-badge&labelColor=a78bfa" alt="Metasub"/></a>
-  <a href="https://adventuredao.com"><img src="https://img.shields.io/badge/Adventure_DAO-Web3_Academy-161b22?style=for-the-badge&labelColor=a78bfa" alt="Adventure DAO"/></a>
+  <a href="http://intentswap.io"><img src="https://img.shields.io/badge/IntentSwap-Platform-161b22?style=for-the-badge&labelColor=f5a524" alt="IntentSwap"/></a>
+  <a href="https://metasub.xyz"><img src="https://img.shields.io/badge/Metasub-Web3-161b22?style=for-the-badge&labelColor=f5a524" alt="Metasub"/></a>
+  <a href="https://adventuredao.com"><img src="https://img.shields.io/badge/Adventure_DAO-Web3_Academy-161b22?style=for-the-badge&labelColor=f5a524" alt="Adventure DAO"/></a>
   <br/>
-  <a href="https://dev.vireo.me"><img src="https://img.shields.io/badge/Vireo-SaaS-161b22?style=for-the-badge&labelColor=22d3ee" alt="Vireo"/></a>
-  <a href="http://ubuntuinterior.com"><img src="https://img.shields.io/badge/Ubuntu_Interior-E--commerce-161b22?style=for-the-badge&labelColor=3fb950" alt="Ubuntu Interior"/></a>
-  <a href="https://7vowswed.com"><img src="https://img.shields.io/badge/7_Vows-Web_App-161b22?style=for-the-badge&labelColor=3fb950" alt="7 Vows"/></a>
-  <a href="https://easymb.in"><img src="https://img.shields.io/badge/EasyMB-Web_App-161b22?style=for-the-badge&labelColor=3fb950" alt="EasyMB"/></a>
+  <a href="https://dev.vireo.me"><img src="https://img.shields.io/badge/Vireo-SaaS-161b22?style=for-the-badge&labelColor=d8891a" alt="Vireo"/></a>
+  <a href="http://ubuntuinterior.com"><img src="https://img.shields.io/badge/Ubuntu_Interior-E--commerce-161b22?style=for-the-badge&labelColor=d8891a" alt="Ubuntu Interior"/></a>
+  <a href="https://7vowswed.com"><img src="https://img.shields.io/badge/7_Vows-Web_App-161b22?style=for-the-badge&labelColor=d8891a" alt="7 Vows"/></a>
+  <a href="https://easymb.in"><img src="https://img.shields.io/badge/EasyMB-Web_App-161b22?style=for-the-badge&labelColor=d8891a" alt="EasyMB"/></a>
 </p>
 
-<br/>
+<p align="center"><sub>🏆 Winner, Code Hunter 2024 &nbsp;·&nbsp; 🥉 3rd place, Web Dev Hackathon 2024 &nbsp;·&nbsp; 🎓 B.Tech CSE, Indore</sub></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-activity-dark.svg">
-  <img width="100%" alt="06 — GitHub: Activity" src="assets/section-activity-light.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Arpitpatidar00&hide_border=true&border_radius=14&date_format=M%20j%5B%2C%20Y%5D&background=161b22&stroke=30363d&ring=f5a524&fire=f5a524&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=f5a524&sideLabels=8b949e&dates=8b949e">
-  <img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Arpitpatidar00&hide_border=true&border_radius=14&date_format=M%20j%5B%2C%20Y%5D&background=f6f8fa&stroke=d0d7de&ring=d97706&fire=d97706&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=d97706&sideLabels=59636e&dates=59636e">
-</picture>
-
-<p align="center"><sub>🏆 Winner — Code Hunter 2024 &nbsp;·&nbsp; 🥉 3rd place — Web Dev Hackathon 2024 &nbsp;·&nbsp; 🎓 B.Tech CSE, Indore</sub></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img width="100%" alt="Thanks for stopping by — let's build something" src="assets/footer-light.svg">
-</picture>
+<p align="center">
+<a href="https://portfolio-v1-arpit-patidars-projects-8854eb72.vercel.app">portfolio</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/arpit-patidar-05b413232/">linkedin</a> &nbsp;/&nbsp; <a href="https://x.com/devArpit0">x</a> &nbsp;/&nbsp; <a href="mailto:arpitpatidarappi01@gmail.com">email</a>
+</p>
