@@ -3,7 +3,7 @@
   "repo": "Stackroost",
   "title": "Stackroost",
   "description": "macOS developer console in one window \u2014 Homebrew services, ports, SSH server fleet, system doctor and disk cleanup. Tauri 2 + Rust + React 19.",
-  "language": "Rust",
+  "language": "TypeScript",
   "stars": 0,
   "url": "https://github.com/Arpitpatidar00/Stackroost"
  },
